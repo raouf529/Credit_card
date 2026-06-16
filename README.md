@@ -4,7 +4,7 @@ Dataset: `CC GENERAL.csv`
 
 Short description
 - This dataset contains anonymized customer credit-card activity and account standing metrics used for customer segmentation and clustering (K-means).
-- data tooken from kaggle[]
+- data tooken from (kaggle)[https://www.kaggle.com/datasets/youssefelbadry10/cc-general]
 - Before clustering, drop `CUST_ID` (unique identifier) so it does not influence clustering.
 
 Dataset fields
